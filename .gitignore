@@ -1,0 +1,4 @@
+.matplotlib-cache
+.streamlit
+.venv
+.idea
